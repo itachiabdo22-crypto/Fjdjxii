@@ -1,0 +1,1071 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#170d20">
+<title>إلى حبيبتي الغالية ♡</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Amiri:wght@400;700&display=swap');
+
+:root {
+ --pink:#ff8fbd;
+ --rose:#e85d91;
+ --cream:#fff0f5;
+ --plum:#241326;
+ --gold:#f6d79b;
+ --muted:#d8bdcb;
+}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+
+body{
+ margin:0;
+ background:#170d20;
+ color:var(--cream);
+ font-family:'Cairo',sans-serif;
+ overflow-x:hidden;
+}
+
+button{font:inherit;cursor:pointer}
+
+#particles{
+ position:fixed;
+ inset:0;
+ pointer-events:none;
+ z-index:0;
+ overflow:hidden;
+}
+
+.spark{
+ position:absolute;
+ bottom:-30px;
+ color:#ffb5d1;
+ opacity:0;
+ animation:rise linear infinite;
+ text-shadow:0 0 12px #ff80b5;
+}
+
+@keyframes rise{
+ 0%{transform:translateY(0) rotate(0);opacity:0}
+ 15%{opacity:.7}
+ 85%{opacity:.5}
+ 100%{transform:translateY(-115vh) rotate(240deg);opacity:0}
+}
+
+.page{position:relative;z-index:1}
+
+.topbar{
+ position:fixed;
+ z-index:20;
+ top:0;
+ left:0;
+ right:0;
+ display:flex;
+ align-items:center;
+ justify-content:space-between;
+ padding:12px 5%;
+ background:#170d20c9;
+ backdrop-filter:blur(14px);
+ border-bottom:1px solid #ffffff16;
+}
+
+.brand{
+ font-family:'Amiri',serif;
+ color:var(--pink);
+ font-size:23px;
+}
+
+.music-btn,.small-btn{
+ border:1px solid #ff9fc766;
+ background:#ffffff0d;
+ color:#ffe6f0;
+ border-radius:30px;
+ padding:9px 16px;
+}
+
+.music-btn.playing{
+ background:#e85d9150;
+ box-shadow:0 0 20px #e85d9160;
+}
+
+section{
+ padding:90px 7%;
+ position:relative;
+}
+
+.hero{
+ min-height:100svh;
+ display:grid;
+ place-items:center;
+ text-align:center;
+ padding-top:115px;
+ background:
+ linear-gradient(180deg,#1b1023a8,#170d20ee),
+ url('cover.JPEG') center/cover;
+}
+
+.hero-inner{max-width:850px}
+
+.eyebrow{
+ letter-spacing:3px;
+ color:var(--gold);
+ font-size:12px;
+}
+
+h1{
+ font-family:'Amiri',serif;
+ font-size:clamp(43px,9vw,86px);
+ line-height:1.35;
+ margin:14px 0;
+ color:#fff0f6;
+ text-shadow:0 5px 35px #ff7eae66;
+}
+
+.hero p{
+ font-size:clamp(16px,3vw,21px);
+ line-height:2;
+ color:#f6dce8;
+ max-width:700px;
+ margin:0 auto 25px;
+}
+
+.glow{color:var(--pink)}
+
+.primary{
+ border:0;
+ border-radius:40px;
+ padding:13px 28px;
+ color:#2b1220;
+ background:linear-gradient(120deg,#ffd6e5,#ff91bd,#f7d89e);
+ font-weight:800;
+ box-shadow:0 8px 30px #ff8fbd45;
+ transition:.25s;
+}
+
+.primary:hover{
+ transform:translateY(-4px);
+ box-shadow:0 12px 35px #ff8fbd80;
+}
+
+.scroll-hint{
+ margin-top:45px;
+ color:#d7b6c7;
+ font-size:13px;
+}
+
+.section-head{
+ text-align:center;
+ max-width:700px;
+ margin:0 auto 38px;
+}
+
+.section-head h2{
+ font-family:'Amiri',serif;
+ font-size:clamp(32px,6vw,52px);
+ margin:0 0 8px;
+ color:#ffd4e4;
+}
+
+.section-head p{
+ color:var(--muted);
+ line-height:2;
+ margin:0;
+}
+
+.intro-grid,.memory-grid,.reasons-grid,.gallery{
+ display:grid;
+ grid-template-columns:repeat(3,1fr);
+ gap:18px;
+ max-width:1100px;
+ margin:auto;
+}
+
+.glass{
+ background:linear-gradient(145deg,#ffffff12,#ffffff06);
+ border:1px solid #ffb8d42b;
+ border-radius:23px;
+ padding:24px;
+ box-shadow:0 15px 45px #00000020;
+ backdrop-filter:blur(8px);
+}
+
+.intro-card{
+ text-align:center;
+ min-height:190px;
+}
+
+.icon{
+ font-size:34px;
+ display:block;
+ margin-bottom:12px;
+}
+
+.glass h3{
+ color:#ffc6dc;
+ margin:5px 0 10px;
+ font-size:19px;
+}
+
+.glass p{
+ color:#e4cbd7;
+ line-height:1.9;
+ margin:0;
+ font-size:14px;
+}
+
+.quote{
+ max-width:850px;
+ margin:35px auto 0;
+ text-align:center;
+ padding:30px;
+ border-right:3px solid var(--pink);
+ background:#ffffff08;
+ border-radius:18px;
+ font:24px/2 'Amiri',serif;
+ color:#ffe0eb;
+}
+
+#letter{
+ background:radial-gradient(ellipse at center,#49233c 0,#241326 55%,#170d20 100%);
+}
+
+.letter-wrap{
+ max-width:760px;
+ margin:auto;
+ text-align:center;
+}
+
+.envelope{
+ width:min(330px,85vw);
+ height:210px;
+ margin:35px auto;
+ position:relative;
+ cursor:pointer;
+ perspective:800px;
+}
+
+.env-body{
+ position:absolute;
+ inset:0;
+ background:linear-gradient(140deg,#f6a9c7,#b84e7b);
+ border-radius:12px;
+ box-shadow:0 15px 40px #0005;
+ overflow:hidden;
+}
+
+.env-flap{
+ position:absolute;
+ top:0;
+ left:0;
+ width:0;
+ height:0;
+ border-left:165px solid transparent;
+ border-right:165px solid transparent;
+ border-top:125px solid #ffd1e1;
+ transform-origin:top;
+ transition:transform .8s;
+ z-index:3;
+ filter:drop-shadow(0 4px 3px #6a2348);
+}
+
+.env-seal{
+ position:absolute;
+ z-index:4;
+ top:88px;
+ left:50%;
+ transform:translateX(-50%);
+ font-size:34px;
+ transition:.3s;
+}
+
+.letter-paper{
+ position:absolute;
+ z-index:2;
+ left:8%;
+ right:8%;
+ top:15px;
+ height:175px;
+ background:#fff5f7;
+ color:#6b3150;
+ border-radius:8px;
+ padding:18px 15px;
+ line-height:1.8;
+ transition:transform .8s,top .8s;
+ overflow:auto;
+ font-family:'Amiri',serif;
+ font-size:17px;
+}
+
+.envelope.open .env-flap{
+ transform:rotateX(180deg);
+}
+
+.envelope.open .env-seal{opacity:0}
+
+.envelope.open .letter-paper{
+ top:-100px;
+ transform:translateY(-10px);
+}
+
+.letter-hint{
+ color:#f7c9dc;
+ font-size:13px;
+}
+
+#letterText{
+ display:none;
+ max-width:720px;
+ margin:30px auto;
+ padding:28px;
+ text-align:right;
+ background:#fff5f7;
+ color:#63314c;
+ border-radius:20px;
+ line-height:2.2;
+ font:20px/2.1 'Amiri',serif;
+ box-shadow:0 15px 50px #0004;
+}
+
+#letterText.show{
+ display:block;
+ animation:appear .7s;
+}
+
+@keyframes appear{
+ from{opacity:0;transform:translateY(15px)}
+ to{opacity:1;transform:none}
+}
+
+.memory-card{
+ padding:0;
+ overflow:hidden;
+ cursor:pointer;
+ transition:.3s;
+ min-height:260px;
+}
+
+.memory-card:hover{transform:translateY(-7px)}
+
+.memory-card img{
+ width:100%;
+ height:175px;
+ object-fit:cover;
+ display:block;
+}
+
+.memory-card div{padding:16px}
+.memory-card h3{margin:0 0 6px}
+.memory-card p{font-size:13px}
+
+.reasons-grid{grid-template-columns:repeat(2,1fr)}
+
+.reason{
+ display:flex;
+ gap:15px;
+ align-items:flex-start;
+}
+
+.reason .icon{
+ font-size:25px;
+ margin:0;
+}
+
+.reason p{font-size:14px}
+
+.gallery{grid-template-columns:repeat(4,1fr)}
+
+.gallery img{
+ width:100%;
+ height:190px;
+ object-fit:cover;
+ border-radius:17px;
+ border:1px solid #ffb8d44a;
+ cursor:pointer;
+ transition:.3s;
+}
+
+.gallery img:hover{
+ transform:scale(1.035);
+ filter:brightness(1.1);
+}
+
+#surprise{
+ text-align:center;
+ background:linear-gradient(180deg,#170d20,#35172d,#170d20);
+}
+
+.surprise-box{
+ max-width:760px;
+ margin:auto;
+}
+
+.gift{
+ font-size:85px;
+ display:block;
+ filter:drop-shadow(0 0 20px #ff8fbd70);
+ animation:bob 2s infinite ease-in-out;
+}
+
+@keyframes bob{
+ 50%{transform:translateY(-12px) rotate(4deg)}
+}
+
+#surpriseMessage{
+ display:none;
+ margin:25px auto 0;
+ padding:25px;
+ max-width:650px;
+ border:1px solid #ff9fc755;
+ border-radius:20px;
+ background:#ffffff0d;
+ line-height:2;
+ font-family:'Amiri',serif;
+ font-size:25px;
+ color:#ffe0eb;
+}
+
+#surpriseMessage.show{
+ display:block;
+ animation:appear .6s;
+}
+
+#finale{
+ text-align:center;
+ min-height:65vh;
+ display:grid;
+ place-items:center;
+ background:
+ linear-gradient(#170d20b8,#170d20ee),
+ url('stars.JPEG') center/cover;
+}
+
+.final-heart{
+ font-size:65px;
+ animation:heartbeat 1.5s infinite;
+}
+
+@keyframes heartbeat{
+ 10%,30%{transform:scale(1.15)}
+ 20%,40%,100%{transform:scale(1)}
+}
+
+footer{
+ text-align:center;
+ padding:25px;
+ color:#b99bad;
+ font-size:12px;
+ border-top:1px solid #ffffff15;
+}
+
+.modal{
+ position:fixed;
+ inset:0;
+ background:#09050de8;
+ z-index:50;
+ display:none;
+ align-items:center;
+ justify-content:center;
+ padding:20px;
+}
+
+.modal.show{display:flex}
+
+.modal img{
+ max-width:min(900px,95vw);
+ max-height:82vh;
+ object-fit:contain;
+ border-radius:16px;
+}
+
+.close{
+ position:absolute;
+ top:20px;
+ left:22px;
+ border:1px solid #fff5;
+ background:#ffffff15;
+ color:white;
+ border-radius:50%;
+ width:42px;
+ height:42px;
+ font-size:22px;
+}
+
+.toast{
+ position:fixed;
+ bottom:20px;
+ left:50%;
+ transform:translate(-50%,20px);
+ opacity:0;
+ z-index:60;
+ background:#fff0f5;
+ color:#612b48;
+ padding:12px 20px;
+ border-radius:30px;
+ transition:.3s;
+ pointer-events:none;
+}
+
+.toast.show{
+ opacity:1;
+ transform:translate(-50%,0);
+}
+
+@media(max-width:750px){
+ section{padding:75px 5%}
+ .intro-grid,.memory-grid{grid-template-columns:1fr 1fr}
+ .gallery{grid-template-columns:repeat(2,1fr)}
+ .gallery img{height:155px}
+ .reasons-grid{grid-template-columns:1fr}
+ .topbar{padding:10px 4%}
+ .brand{font-size:19px}
+ .music-btn{padding:8px 12px;font-size:12px}
+}
+
+@media(max-width:420px){
+ .intro-grid,.memory-grid{grid-template-columns:1fr}
+ .quote{font-size:20px}
+}
+</style>
+</head>
+
+<body>
+
+<div id="particles"></div>
+
+<audio id="music" src="music.mp3" loop preload="none"></audio>
+
+<header class="topbar">
+ <div class="brand">♡ حكاية قلب ♡</div>
+ <button class="music-btn" id="musicBtn" onclick="toggleMusic()">
+  ♫ تشغيل الموسيقى
+ </button>
+</header>
+
+<main class="page">
+
+<!-- الصفحة الرئيسية -->
+<section class="hero" id="home">
+
+ <div class="hero-inner">
+
+  <div class="eyebrow">
+   A LITTLE UNIVERSE MADE WITH LOVE
+  </div>
+
+  <h1>
+   إلى <span class="glow">حبيبتي الغالية</span>
+  </h1>
+
+  <p>
+   هناك أشخاص لا يشبهون أحداً…
+   يأتون إلى حياتنا فيصبح لكل شيء معنى أجمل.
+   وهذا العالم الصغير صُنع ليقول لكِ إنكِ
+   حكاية جميلة لا تشبه أي حكاية.
+  </p>
+
+  <button class="primary"
+   onclick="document.querySelector('#story').scrollIntoView({behavior:'smooth'})">
+   اكتشفي عالمكِ الساحر ✨
+  </button>
+
+  <div class="scroll-hint">
+   انزلي بهدوء… فهناك مفاجآت تنتظركِ ♡
+   <br>⌄
+  </div>
+
+ </div>
+</section>
+
+<!-- عالمها -->
+<section id="story">
+
+ <div class="section-head">
+  <h2>عالمٌ صغير يشبهكِ</h2>
+  <p>
+   ليس مجرد موقع… إنها مساحة مليئة بالكلمات
+   والذكريات واللحظات التي أتمنى أن ترسم
+   ابتسامة على وجهكِ.
+  </p>
+ </div>
+
+ <div class="intro-grid">
+
+  <article class="glass intro-card">
+   <span class="icon">🌷</span>
+   <h3>مثل الزهرة</h3>
+   <p>وجودكِ يضيف لوناً جميلاً حتى للأيام العادية.</p>
+  </article>
+
+  <article class="glass intro-card">
+   <span class="icon">🌙</span>
+   <h3>مثل القمر</h3>
+   <p>في هدوئكِ شيء يجعل العالم أقل ضجيجاً وأكثر دفئاً.</p>
+  </article>
+
+  <article class="glass intro-card">
+   <span class="icon">⭐</span>
+   <h3>مثل النجمة</h3>
+   <p>لكِ لمعتكِ الخاصة، ولا يمكن لشيء أن يأخذ مكانها.</p>
+  </article>
+
+ </div>
+
+ <div class="quote">
+  «لو كان للطمأنينة شكل، ربما كانت ابتسامتكِ…
+  ولو كان للجمال عنوان، لكان في تفاصيلكِ.»
+ </div>
+
+</section>
+
+<!-- الرسالة -->
+<section id="letter">
+
+ <div class="section-head">
+  <h2>رسالة من القلب 💌</h2>
+  <p>اضغطي على الظرف وافتحي الرسالة… كُتبت لكِ بكل رقة.</p>
+ </div>
+
+ <div class="letter-wrap">
+
+  <div class="envelope" id="envelope" onclick="openLetter()">
+
+   <div class="env-body"></div>
+
+   <div class="letter-paper">
+    إلى صاحبة المكان الأجمل في القلب…
+    <br>
+    هناك كلام ينتظر أن تقرئيه ♡
+   </div>
+
+   <div class="env-flap"></div>
+   <div class="env-seal">♡</div>
+
+  </div>
+
+  <div class="letter-hint">
+   المسي الظرف لفتح الرسالة
+  </div>
+
+  <div id="letterText">
+
+   إلى حبيبتي الغالية…
+
+   <br><br>
+
+   ربما لا تكفي الكلمات لوصف مكانتكِ،
+   لكنني أردت أن أصنع لكِ شيئاً يبقى،
+   شيئاً تفتحينه فتجدين فيه بعضاً من الحب والاهتمام.
+
+   <br><br>
+
+   أتمنى أن تكون أيامكِ مليئة بالضحكات التي لا تنتهي،
+   وبالأحلام التي تتحقق واحدة تلو الأخرى.
+   أتمنى أن تجدي في كل صباح سبباً جديداً لتبتسمي،
+   وأن تعرفي دائماً أنكِ تستحقين كل الأشياء الجميلة.
+
+   <br><br>
+
+   لا أريد لهذا العالم الصغير أن يكون مثالياً؛
+   أريده فقط أن يشبه إحساسي حين أفكر بكِ:
+   دافئاً، لطيفاً، ومليئاً بالتفاصيل الجميلة.
+
+   <br><br>
+
+   لكِ من القلب… كل الورد وكل الود. ♡
+
+  </div>
+
+ </div>
+</section>
+
+<!-- الأماكن الخيالية -->
+<section id="memories">
+
+ <div class="section-head">
+  <h2>أماكن من عالم الخيال</h2>
+  <p>
+   كل صورة هنا نافذة إلى حكاية صغيرة.
+   اضغطي على أي بطاقة لتشاهديها بحجم أكبر.
+  </p>
+ </div>
+
+ <div class="memory-grid">
+
+  <article class="glass memory-card"
+   onclick="showImage('castle.JPEG')">
+   <img src="castle.JPEG" alt="قلعة الأحلام">
+   <div>
+    <h3>قلعة الأحلام 🏰</h3>
+    <p>مكان تُخبّأ فيه الأمنيات الجميلة.</p>
+   </div>
+  </article>
+
+  <article class="glass memory-card"
+   onclick="showImage('forest.JPEG')">
+   <img src="forest.JPEG" alt="غابة الأمنيات">
+   <div>
+    <h3>غابة الأمنيات 🌲</h3>
+    <p>حيث الهدوء يهمس بأجمل الحكايات.</p>
+   </div>
+  </article>
+
+  <article class="glass memory-card"
+   onclick="showImage('island.JPEG')">
+   <img src="island.JPEG" alt="جزيرة الحب">
+   <div>
+    <h3>جزيرة الورد 🌸</h3>
+    <p>جزيرة صغيرة لا يسكنها إلا الفرح.</p>
+   </div>
+  </article>
+
+  <article class="glass memory-card"
+   onclick="showImage('library.JPEG')">
+   <img src="library.JPEG" alt="مكتبة الحكايات">
+   <div>
+    <h3>مكتبة الحكايات 📚</h3>
+    <p>لكل لحظة جميلة صفحة لا تُنسى.</p>
+   </div>
+  </article>
+
+ </div>
+</section>
+
+<!-- الأسباب -->
+<section id="reasons">
+
+ <div class="section-head">
+  <h2>أشياء تجعل الحياة أجمل</h2>
+  <p>
+   ليست قائمة كاملة، فالأشياء الجميلة فيكِ أكثر من أن تُحصى.
+  </p>
+ </div>
+
+ <div class="reasons-grid">
+
+  <article class="glass reason">
+   <span class="icon">💗</span>
+   <div>
+    <h3>قلبكِ الجميل</h3>
+    <p>الطيبة التي تظهر في التفاصيل الصغيرة،
+    وفي طريقة اهتمامكِ بمن حولكِ.</p>
+   </div>
+  </article>
+
+  <article class="glass reason">
+   <span class="icon">🦋</span>
+   <div>
+    <h3>روحكِ المختلفة</h3>
+    <p>لكِ طريقتكِ الخاصة في جعل اللحظات العادية مميزة.</p>
+   </div>
+  </article>
+
+  <article class="glass reason">
+   <span class="icon">🌼</span>
+   <div>
+    <h3>ضحكتكِ</h3>
+    <p>تفصيلة صغيرة، لكنها قادرة على تغيير مزاج يوم كامل.</p>
+   </div>
+  </article>
+
+  <article class="glass reason">
+   <span class="icon">✨</span>
+   <div>
+    <h3>وجودكِ</h3>
+    <p>أحياناً يكفي أن يكون الشخص المميز موجوداً
+    حتى يصبح كل شيء ألطف.</p>
+   </div>
+  </article>
+
+  <article class="glass reason">
+   <span class="icon">🎀</span>
+   <div>
+    <h3>تفاصيلكِ</h3>
+    <p>الأشياء التي قد لا تنتبهين إليها،
+    لكنها تصنع منكِ شخصاً لا يتكرر.</p>
+   </div>
+  </article>
+
+  <article class="glass reason">
+   <span class="icon">🌹</span>
+   <div>
+    <h3>أنتِ كما أنتِ</h3>
+    <p>لا تحتاجين إلى أن تكوني نسخة من أحد؛
+    جمالكِ في كونكِ أنتِ.</p>
+   </div>
+  </article>
+
+ </div>
+</section>
+
+<!-- معرض الصور -->
+<section id="gallery">
+
+ <div class="section-head">
+  <h2>ركن اللطافة 🎀</h2>
+  <p>
+   وجوه صغيرة وألوان لطيفة لتضيف إلى عالمكِ بعض السعادة.
+  </p>
+ </div>
+
+ <div class="gallery">
+
+  <img src="kitty1.png" alt="رسمة لطيفة 1"
+   onclick="showImage('kitty1.png')">
+
+  <img src="kitty2.png" alt="رسمة لطيفة 2"
+   onclick="showImage('kitty2.png')">
+
+  <img src="kitty3.png" alt="رسمة لطيفة 3"
+   onclick="showImage('kitty3.png')">
+
+  <img src="kitty4.png" alt="رسمة لطيفة 4"
+   onclick="showImage('kitty4.png')">
+
+  <img src="kitty5.png" alt="رسمة لطيفة 5"
+   onclick="showImage('kitty5.png')">
+
+  <img src="kitty6.png" alt="رسمة لطيفة 6"
+   onclick="showImage('kitty6.png')">
+
+  <img src="Kitty8.png" alt="رسمة لطيفة 8"
+   onclick="showImage('Kitty8.png')">
+
+  <img src="stars.JPEG" alt="سماء مليئة بالنجوم"
+   onclick="showImage('stars.JPEG')">
+
+ </div>
+</section>
+
+<!-- المفاجأة -->
+<section id="surprise">
+
+ <div class="surprise-box">
+
+  <div class="section-head">
+   <h2>هناك هدية مخبأة لكِ 🎁</h2>
+   <p>
+    وصلتِ إلى هنا؟ إذن تستحقين مفاجأة صغيرة…
+    اضغطي على الهدية.
+   </p>
+  </div>
+
+  <span class="gift">🎁</span>
+
+  <button class="primary" onclick="revealSurprise()">
+   افتحي هديتكِ ♡
+  </button>
+
+  <div id="surpriseMessage">
+   لو استطعتُ أن أضع كل الأمنيات الجميلة في صندوق،
+   لملأته لكِ دون تردد.
+   أتمنى أن تضحكي كثيراً، وأن تحققي كل ما تحلمين به،
+   وأن يبقى قلبكِ مطمئناً ومزدهراً مثل وردة في الربيع.
+   أنتِ جميلة… ليس لأن العالم يقول ذلك،
+   بل لأن لكِ روحاً تستحق أن يُحتفى بها. 💗
+  </div>
+
+ </div>
+</section>
+
+<!-- النهاية -->
+<section id="finale">
+
+ <div>
+
+  <div class="final-heart">💖</div>
+
+  <h2 style="font:clamp(35px,7vw,60px)/1.5 'Amiri',serif;color:#ffd4e4">
+   تبقين الحكاية الأجمل
+  </h2>
+
+  <p style="color:#e4cbd7;line-height:2">
+   كلما عدتِ إلى هذا المكان،
+   تذكّري أن هناك من أراد أن يصنع لكِ لحظة جميلة.
+  </p>
+
+  <button class="small-btn"
+   onclick="window.scrollTo({top:0,behavior:'smooth'})">
+   العودة إلى بداية الحكاية ↑
+  </button>
+
+ </div>
+
+</section>
+
+</main>
+
+<footer>
+ صُنع بكل الحب والاهتمام ♡ · عالم صغير لحبيبة غالية
+</footer>
+
+<!-- نافذة تكبير الصور -->
+<div class="modal" id="imageModal" onclick="closeImage()">
+
+ <button class="close" aria-label="إغلاق"
+  onclick="closeImage()">×</button>
+
+ <img id="modalImage" src="" alt="صورة مكبرة"
+  onclick="event.stopPropagation()">
+
+</div>
+
+<div class="toast" id="toast">
+ ♡ أنتِ تستحقين كل الأشياء الجميلة ♡
+</div>
+
+<script>
+
+const music=document.getElementById('music');
+const musicBtn=document.getElementById('musicBtn');
+
+function toggleMusic(){
+
+ if(music.paused){
+
+  music.play().then(()=>{
+
+   musicBtn.textContent='♫ الموسيقى تعمل';
+   musicBtn.classList.add('playing');
+
+  }).catch(()=>{
+
+   toast('تعذّر تشغيل الموسيقى؛ تأكدي من وجود music.mp3');
+
+  });
+
+ }else{
+
+  music.pause();
+  musicBtn.textContent='♫ تشغيل الموسيقى';
+  musicBtn.classList.remove('playing');
+
+ }
+
+}
+
+// فتح الرسالة
+function openLetter(){
+
+ const env=document.getElementById('envelope');
+
+ env.classList.toggle('open');
+
+ document.getElementById('letterText').classList.toggle(
+  'show',
+  env.classList.contains('open')
+ );
+
+ if(env.classList.contains('open')){
+
+  setTimeout(()=>{
+
+   document.getElementById('letterText').scrollIntoView({
+    behavior:'smooth',
+    block:'center'
+   });
+
+  },350);
+
+ }
+
+}
+
+// فتح المفاجأة
+function revealSurprise(){
+
+ const msg=document.getElementById('surpriseMessage');
+
+ msg.classList.add('show');
+
+ for(let i=0;i<22;i++){
+  makeSpark(true);
+ }
+
+}
+
+// تكبير الصور
+function showImage(src){
+
+ document.getElementById('modalImage').src=src;
+
+ document.getElementById('imageModal').classList.add('show');
+
+}
+
+// إغلاق الصور
+function closeImage(){
+
+ document.getElementById('imageModal').classList.remove('show');
+
+}
+
+// إشعار صغير
+let toastTimer;
+
+function toast(message){
+
+ const t=document.getElementById('toast');
+
+ t.textContent=message;
+
+ t.classList.add('show');
+
+ clearTimeout(toastTimer);
+
+ toastTimer=setTimeout(()=>{
+
+  t.classList.remove('show');
+
+ },2600);
+
+}
+
+// إنشاء القلوب والنجوم المتحركة
+function makeSpark(burst=false){
+
+ const p=document.createElement('span');
+
+ p.className='spark';
+
+ p.textContent=['♡','✦','✧','♥','🌸'][
+  Math.floor(Math.random()*5)
+ ];
+
+ p.style.left=Math.random()*100+'%';
+
+ p.style.fontSize=(12+Math.random()*20)+'px';
+
+ p.style.animationDuration=(
+  burst?2+Math.random()*2:8+Math.random()*12
+ )+'s';
+
+ p.style.animationDelay=(
+  burst?Math.random()*.5:Math.random()*8
+ )+'s';
+
+ document.getElementById('particles').appendChild(p);
+
+ setTimeout(()=>p.remove(),18000);
+
+}
+
+// نجوم عند بداية الموقع
+for(let i=0;i<24;i++){
+ makeSpark();
+}
+
+// إغلاق الصورة بزر Escape
+document.addEventListener('keydown',e=>{
+
+ if(e.key==='Escape')closeImage();
+
+});
+
+</script>
+
+</body>
+</html>
